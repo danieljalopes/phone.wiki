@@ -1,4 +1,4 @@
-# Welcome to the phone wiki!
+
 
 This intends to be a simple application that uses Spring Boot to create a REST application.
 The application is a REST service that manages phone numbers from several countries. 
@@ -23,4 +23,5 @@ The Repository Design Pattern is also known as a Data Access Object (DAO). This 
 ### Notification
 [Notification](https://martinfowler.com/eaaDev/Notification.html) is a design pattern that allows to communicate errors from inner layers to upper layers. An example of this use is from the "CountryOperationResult<CountryDto> newCountry(CountryDto country)". CountryOperationResult encapsulates the expected result. When the method is used, it has to check if CountryOperationResult brings any errors and act in conform. The way it is implemented allows for the developer to easily to now the returned value of the method and to gather all the errors collected during the operation.
 
-### Service
+### Service Layer
+The [Service Layer](https://martinfowler.com/eaaCatalog/serviceLayer.html) is to implement an use case. It will orchestrate all the operations needed between other resources like database and other services in order to achieve the desired result. 
